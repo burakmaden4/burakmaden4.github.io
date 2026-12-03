@@ -257,5 +257,38 @@
     }
   }
 
-  window.HL = { parts: parts, hhmm: hhmm, sunTimes: sunTimes, sunLine: sunLine, isNight: isNight, nextFerries: nextFerries, lastFerry: lastFerry, weather: weather, openPano: openPano, closePano: closePano, SH: SH };
+
+  var NIGHT_CSS = [
+    'html.gece body{background:#0B140F}',
+    'html.gece [style*="background: #F2EFE7"],html.gece [style*="background:#F2EFE7"]{background:#0E1913!important}',
+    'html.gece [style*="background: #EFEBE3"],html.gece [style*="background: #E6E1D5"]{background:#13201A!important}',
+    'html.gece [style*="background: #D6E1DE"]{background:#0F2026!important}',
+    'html.gece [style*="background: #C9D3BE"]{background:#1C2E23!important}',
+    'html.gece [style*="color: #0F381D"],html.gece [style*="color:#0F381D"]{color:#ECE6D6!important}',
+    'html.gece [style*="color: #1A2620"]{color:#E2DCCB!important}',
+    'html.gece [style*="color: #55605A"],html.gece [style*="color:#6F7A74"]{color:#A9B1AA!important}',
+    'html.gece [style*="color: #6B542E"]{color:#CDB98F!important}',
+    'html.gece [style*="color: #33505A"],html.gece [style*="color: #4E6965"]{color:#A9BDBF!important}',
+    'html.gece [style*="rgba(15,56,29,0.18)"]{border-color:rgba(242,239,231,0.14)!important}',
+    'html.gece [stroke="#0F381D"]{stroke:#ECE6D6}',
+    'html.gece [fill="#E7E3D7"]{fill:#1A2A21}html.gece [fill="#D6E1DE"]{fill:#0F2026}html.gece [fill="#C9D3BE"]{fill:#22362A}html.gece [fill="#AFC1A4"]{fill:#2D4535}html.gece [fill="#7E9894"]{fill:#5B7470}',
+    'html.gece video[src*="ab34d2336c"],html.gece video[src*="8b6ccb8c35"],html.gece video[src*="f8808a07bb"]{filter:brightness(.62) saturate(.85) sepia(.12) contrast(1.06)}',
+    'html.gece .lk{color:#ECE6D6!important}',
+    'html.gece img{filter:brightness(.9)}',
+    'body,section,div,span,p,a,li,button,input{transition:background-color .6s ease,color .6s ease,border-color .6s ease}',
+    '.hl-tg{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 12px;margin-left:12px;border:1px solid rgba(242,239,231,.45);background:transparent;color:#F2EFE7;font:500 10px/1 Jost,sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;border-radius:15px;white-space:nowrap}',
+    '.hl-tg:hover{background:rgba(242,239,231,.12)}'
+  ].join('');
+  function applyNight(on) {
+    var st = document.getElementById('hl-night-css');
+    if (!st) { st = document.createElement('style'); st.id = 'hl-night-css'; st.textContent = NIGHT_CSS; document.head.appendChild(st); }
+    document.documentElement.classList.toggle('gece', !!on);
+  }
+  function waitTxt(w, tomorrow) {
+    if (tomorrow) return 'Yarın';
+    if (w < 60) return w + ' dk sonra';
+    var h = Math.floor(w / 60), m = w % 60;
+    return h + ' sa' + (m ? ' ' + m + ' dk' : '') + ' sonra';
+  }
+  window.HL = { applyNight: applyNight, waitTxt: waitTxt, parts: parts, hhmm: hhmm, sunTimes: sunTimes, sunLine: sunLine, isNight: isNight, nextFerries: nextFerries, lastFerry: lastFerry, weather: weather, openPano: openPano, closePano: closePano, SH: SH };
 })();

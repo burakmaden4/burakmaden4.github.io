@@ -152,8 +152,8 @@ window.LogicM = class extends DCLogic {
     this.try3d = 0; this.mount3d();
     if (window.HL) {
       const pull = () => { this.wAt = Date.now(); HL.weather().then((w) => { if (w) this.setState({ live: w }); }); };
-      pull();
-      this.clock = setInterval(() => { const d = HL.isNight(); const up = { now: Date.now() }; if (d !== this.state.dark) { up.dark = d; if (!this.manual3) up.night3 = d; } this.setState(up); if (Date.now() - this.wAt > 900000) pull(); }, 30000);
+      pull(); HL.applyNight(this.state.dark);
+      this.clock = setInterval(() => { const d = HL.isNight(); const up = { now: Date.now() }; if (!this.manualDark && d !== this.state.dark) { up.dark = d; HL.applyNight(d); if (!this.manual3) up.night3 = d; } this.setState(up); if (Date.now() - this.wAt > 900000) pull(); }, 30000);
     }
   }
   mount3d() {
@@ -185,7 +185,8 @@ window.LogicM = class extends DCLogic {
     const s = this.state;
     const nowD = new Date(s.now), HLx = window.HL, lv = s.live;
     const sunI = HLx ? HLx.sunLine(nowD) : null, nfK = HLx ? HLx.nextFerries('kabatas', 1, nowD)[0] : null, nfB = HLx ? HLx.nextFerries('bostanci', 1, nowD)[0] : null;
-    const live = { time: HLx ? HLx.hhmm(HLx.parts(nowD).min) : '', mood: s.dark ? 'Adada akşam' : 'Adada gündüz',
+    const live = { tgl: s.dark ? '☀ Gündüzü gör' : '☾ Geceyi gör', toggle: () => { this.manualDark = true; const d = !this.state.dark; if (window.HL) HL.applyNight(d); this.setState({ dark: d, night3: d }); },
+      time: HLx ? HLx.hhmm(HLx.parts(nowD).min) : '', mood: s.dark ? 'Adada akşam' : 'Adada gündüz',
       temp: lv ? lv.temp + '°' : '·', desc: lv ? lv.desc : 'Yükleniyor',
       sea: lv && lv.sea != null ? lv.sea + '°' : '·', seaSub: lv ? 'Rüzgâr ' + lv.wind + ' km/s' : 'Yükleniyor',
       sunL: sunI ? sunI.label : '', sunT: sunI ? sunI.time : '', sunN: sunI ? sunI.note : '',
@@ -286,8 +287,10 @@ window.LogicM = class extends DCLogic {
     const SHK = { kabatas: 'kabatas', kadikoy: 'kadikoy', eminonu: 'eminonu', bostanci: 'bostanci', ist: 'kabatas' };
     const fk = window.HL ? SHK[s.org] : null, wmin = parseInt(cw[2], 10);
     const nf = fk ? HL.nextFerries(fk, 3, new Date(s.now)) : [];
-    const ferry = { has: nf.length > 0, from: fk ? HL.SH[fk].label : '', list: nf.map((f) => ({ dep: f.dep, arr: f.arr, door: HL.hhmm(f.arrMin + wmin), when: f.wait <= 90 ? f.wait + ' dk sonra' : (f.tomorrow ? 'Yarın' : 'Bugün') })),
-      note: fk ? 'Şehir Hatları kış tarifesi. Hillora’ya varış, aşağıda seçtiğiniz iskele ulaşımıyla hesaplanır.' : 'Bu iskeleden özel motorlar kalkıyor; sefer saatlerini işletmeden teyit edin.' };
+    const ferry0 = { has: nf.length > 0, from: fk ? HL.SH[fk].label : '', list: nf.map((f) => ({ dep: f.dep, arr: f.arr, door: HL.hhmm(f.arrMin + wmin), when: HL.waitTxt(f.wait, f.tomorrow) })),
+      way: way.label.toLocaleLowerCase('tr') + ' ' + parseInt(way.min, 10) + ' dk',
+      note: fk ? 'Şehir Hatları kış tarifesi, saat her dakika güncellenir. İskeleden Hillora’ya geçiş, aşağıda seçtiğiniz ulaşımla hesaplanır.' : 'Bu iskeleden özel motorlar kalkıyor; sefer saatlerini işletmeden teyit edin.' };
+    const ferry = Object.assign(ferry0, { first: ferry0.list[0] || {}, rest: ferry0.list.slice(1), lead: ferry0.list[0] && ferry0.list[0].when === 'Yarın' ? 'Bugün sefer kalmadı · yarın ilk vapurla' : 'Sıradaki vapura binerseniz' });
     const MOM = [
       { t: '07:30', title: 'Orman yolu', line: 'Kapıdan çıkıp yokuşu tırmanınca çam ormanı başlıyor. Adada araba yok; yolda bisikletliler ve kuş sesi.', v: 'v_kosu_drone' },
       { t: '09:30', title: 'Terasta kahvaltı', line: 'Sofra denize karşı kuruluyor. Çay demlenirken karşı kıyıda İstanbul uyanıyor.', v: 'kahvalti' },
@@ -366,8 +369,8 @@ window.LogicD = class extends DCLogic {
     this.try3d = 0; this.mount3d();
     if (window.HL) {
       const pull = () => { this.wAt = Date.now(); HL.weather().then((w) => { if (w) this.setState({ live: w }); }); };
-      pull();
-      this.clock = setInterval(() => { const d = HL.isNight(); const up = { now: Date.now() }; if (d !== this.state.dark) { up.dark = d; if (!this.manual3) up.night3 = d; } this.setState(up); if (Date.now() - this.wAt > 900000) pull(); }, 30000);
+      pull(); HL.applyNight(this.state.dark);
+      this.clock = setInterval(() => { const d = HL.isNight(); const up = { now: Date.now() }; if (!this.manualDark && d !== this.state.dark) { up.dark = d; HL.applyNight(d); if (!this.manual3) up.night3 = d; } this.setState(up); if (Date.now() - this.wAt > 900000) pull(); }, 30000);
     }
   }
   mount3d() {
@@ -399,7 +402,8 @@ window.LogicD = class extends DCLogic {
     const s = this.state;
     const nowD = new Date(s.now), HLx = window.HL, lv = s.live;
     const sunI = HLx ? HLx.sunLine(nowD) : null, nfK = HLx ? HLx.nextFerries('kabatas', 1, nowD)[0] : null, nfB = HLx ? HLx.nextFerries('bostanci', 1, nowD)[0] : null;
-    const live = { time: HLx ? HLx.hhmm(HLx.parts(nowD).min) : '', mood: s.dark ? 'Adada akşam' : 'Adada gündüz',
+    const live = { tgl: s.dark ? '☀ Gündüzü gör' : '☾ Geceyi gör', toggle: () => { this.manualDark = true; const d = !this.state.dark; if (window.HL) HL.applyNight(d); this.setState({ dark: d, night3: d }); },
+      time: HLx ? HLx.hhmm(HLx.parts(nowD).min) : '', mood: s.dark ? 'Adada akşam' : 'Adada gündüz',
       temp: lv ? lv.temp + '°' : '·', desc: lv ? lv.desc : 'Yükleniyor',
       sea: lv && lv.sea != null ? lv.sea + '°' : '·', seaSub: lv ? 'Rüzgâr ' + lv.wind + ' km/s' : 'Yükleniyor',
       sunL: sunI ? sunI.label : '', sunT: sunI ? sunI.time : '', sunN: sunI ? sunI.note : '',
@@ -500,8 +504,10 @@ window.LogicD = class extends DCLogic {
     const SHK = { kabatas: 'kabatas', kadikoy: 'kadikoy', eminonu: 'eminonu', bostanci: 'bostanci', ist: 'kabatas' };
     const fk = window.HL ? SHK[s.org] : null, wmin = parseInt(cw[2], 10);
     const nf = fk ? HL.nextFerries(fk, 3, new Date(s.now)) : [];
-    const ferry = { has: nf.length > 0, from: fk ? HL.SH[fk].label : '', list: nf.map((f) => ({ dep: f.dep, arr: f.arr, door: HL.hhmm(f.arrMin + wmin), when: f.wait <= 90 ? f.wait + ' dk sonra' : (f.tomorrow ? 'Yarın' : 'Bugün') })),
-      note: fk ? 'Şehir Hatları kış tarifesi. Hillora’ya varış, aşağıda seçtiğiniz iskele ulaşımıyla hesaplanır.' : 'Bu iskeleden özel motorlar kalkıyor; sefer saatlerini işletmeden teyit edin.' };
+    const ferry0 = { has: nf.length > 0, from: fk ? HL.SH[fk].label : '', list: nf.map((f) => ({ dep: f.dep, arr: f.arr, door: HL.hhmm(f.arrMin + wmin), when: HL.waitTxt(f.wait, f.tomorrow) })),
+      way: way.label.toLocaleLowerCase('tr') + ' ' + parseInt(way.min, 10) + ' dk',
+      note: fk ? 'Şehir Hatları kış tarifesi, saat her dakika güncellenir. İskeleden Hillora’ya geçiş, aşağıda seçtiğiniz ulaşımla hesaplanır.' : 'Bu iskeleden özel motorlar kalkıyor; sefer saatlerini işletmeden teyit edin.' };
+    const ferry = Object.assign(ferry0, { first: ferry0.list[0] || {}, rest: ferry0.list.slice(1), lead: ferry0.list[0] && ferry0.list[0].when === 'Yarın' ? 'Bugün sefer kalmadı · yarın ilk vapurla' : 'Sıradaki vapura binerseniz' });
     const MOM = [
       { t: '07:30', title: 'Orman yolu', line: 'Kapıdan çıkıp yokuşu tırmanınca çam ormanı başlıyor. Adada araba yok; yolda bisikletliler ve kuş sesi.', v: 'v_kosu_drone' },
       { t: '09:30', title: 'Terasta kahvaltı', line: 'Sofra denize karşı kuruluyor. Çay demlenirken karşı kıyıda İstanbul uyanıyor.', v: 'kahvalti' },
