@@ -187,7 +187,7 @@ window.LogicM = class extends DCLogic {
     const sunI = HLx ? HLx.sunLine(nowD) : null, nfK = HLx ? HLx.nextFerries('kabatas', 1, nowD)[0] : null, nfB = HLx ? HLx.nextFerries('bostanci', 1, nowD)[0] : null;
     const live = { time: HLx ? HLx.hhmm(HLx.parts(nowD).min) : '', mood: s.dark ? 'Adada akşam' : 'Adada gündüz',
       temp: lv ? lv.temp + '°' : '·', desc: lv ? lv.desc : 'Yükleniyor',
-      sea: lv && lv.sea != null ? lv.sea + '°' : '·', seaSub: lv ? ('Rüzgâr ' + lv.wind + ' km/s' + (lv.wave != null ? ', dalga ' + String(lv.wave).replace('.', ',') + ' m' : '')) : 'Yükleniyor',
+      sea: lv && lv.sea != null ? lv.sea + '°' : '·', seaSub: lv ? 'Rüzgâr ' + lv.wind + ' km/s' : 'Yükleniyor',
       sunL: sunI ? sunI.label : '', sunT: sunI ? sunI.time : '', sunN: sunI ? sunI.note : '',
       fK: nfK ? nfK.dep : '·', fKa: nfK ? (nfK.tomorrow ? 'Yarın · ' : '') + 'Büyükada ' + nfK.arr : '', fB: nfB ? nfB.dep : '·', fBa: nfB ? (nfB.tomorrow ? 'Yarın · ' : '') + 'Büyükada ' + nfB.arr : '' };
     const iso = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
@@ -401,7 +401,7 @@ window.LogicD = class extends DCLogic {
     const sunI = HLx ? HLx.sunLine(nowD) : null, nfK = HLx ? HLx.nextFerries('kabatas', 1, nowD)[0] : null, nfB = HLx ? HLx.nextFerries('bostanci', 1, nowD)[0] : null;
     const live = { time: HLx ? HLx.hhmm(HLx.parts(nowD).min) : '', mood: s.dark ? 'Adada akşam' : 'Adada gündüz',
       temp: lv ? lv.temp + '°' : '·', desc: lv ? lv.desc : 'Yükleniyor',
-      sea: lv && lv.sea != null ? lv.sea + '°' : '·', seaSub: lv ? ('Rüzgâr ' + lv.wind + ' km/s' + (lv.wave != null ? ', dalga ' + String(lv.wave).replace('.', ',') + ' m' : '')) : 'Yükleniyor',
+      sea: lv && lv.sea != null ? lv.sea + '°' : '·', seaSub: lv ? 'Rüzgâr ' + lv.wind + ' km/s' : 'Yükleniyor',
       sunL: sunI ? sunI.label : '', sunT: sunI ? sunI.time : '', sunN: sunI ? sunI.note : '',
       fK: nfK ? nfK.dep : '·', fKa: nfK ? (nfK.tomorrow ? 'Yarın · ' : '') + 'Büyükada ' + nfK.arr : '', fB: nfB ? nfB.dep : '·', fBa: nfB ? (nfB.tomorrow ? 'Yarın · ' : '') + 'Büyükada ' + nfB.arr : '' };
     const iso = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
