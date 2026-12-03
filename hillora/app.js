@@ -142,7 +142,7 @@
 window.__A = {"00d0bb0d517370d01d10b89cbdc53294":"assets/00d0bb0d517370d01d10b89cbdc53294.jpg","127a78da4c482494128be156185bf8ee":"assets/127a78da4c482494128be156185bf8ee.jpg","16f4484bf4d638a0967a1cb1b8f0e5d2":"assets/16f4484bf4d638a0967a1cb1b8f0e5d2.jpg","178baa1a360edf362c06c50448133a73":"assets/178baa1a360edf362c06c50448133a73.jpg","17925fd9412da230aa30188e3ac0fb56":"assets/17925fd9412da230aa30188e3ac0fb56.jpg","1d0800ba649c83c9abba8fb36d9944d6":"assets/1d0800ba649c83c9abba8fb36d9944d6.mp4","2289a7750c3c4ac4f390759ea12e1e97":"assets/2289a7750c3c4ac4f390759ea12e1e97.jpg","23f9c573b34927266ff7ab52d1a46bc8":"assets/23f9c573b34927266ff7ab52d1a46bc8.jpg","2ee702618019190a63465640e8bd5e3f":"assets/2ee702618019190a63465640e8bd5e3f.jpg","3ab327519b8a0bce40939f3b7140e893":"assets/3ab327519b8a0bce40939f3b7140e893.mp4","461aba63e84c7763d463e34731099514":"assets/461aba63e84c7763d463e34731099514.jpg","48792c8a112e3bff8c3059d45a070438":"assets/48792c8a112e3bff8c3059d45a070438.jpg","4c2ce84e95fa2e65cab72aafbf944f21":"assets/4c2ce84e95fa2e65cab72aafbf944f21.jpg","5118d4a214ffab4d8d666f45145cb432":"assets/5118d4a214ffab4d8d666f45145cb432.jpg","5768593868cc312aff3728016b3b46cc":"assets/5768593868cc312aff3728016b3b46cc.mp4","5afaf11833c6ae1decd145f855e078aa":"assets/5afaf11833c6ae1decd145f855e078aa.jpg","5ccca4cda94f7438ce7fb2ad454eaf81":"assets/5ccca4cda94f7438ce7fb2ad454eaf81.mp4","6cd4f8bfa1de72be31a1297862db1920":"assets/6cd4f8bfa1de72be31a1297862db1920.mp4","8b6ccb8c357af6a1efa1a61fa7ba22eb":"assets/8b6ccb8c357af6a1efa1a61fa7ba22eb.mp4","9086579d29f5898ed2dddd31cbd2c548":"assets/9086579d29f5898ed2dddd31cbd2c548.mp4","ab34d2336c70875dc74a9102b2c06608":"assets/ab34d2336c70875dc74a9102b2c06608.mp4","c29c24b82606ecd446bd8b99a0ed045c":"assets/c29c24b82606ecd446bd8b99a0ed045c.mp4","c7e38357dce016d5c43c0c50d8b6e420":"assets/c7e38357dce016d5c43c0c50d8b6e420.mp4","f8808a07bb9bc576e5d8bc7f08977fe7":"assets/f8808a07bb9bc576e5d8bc7f08977fe7.mp4","5dd1ac823adee273f14266f8a5adae5c":"assets/5dd1ac823adee273f14266f8a5adae5c.jpg","7d95e06ecbf6c14ffaa0cc5c1d88cf48":"assets/7d95e06ecbf6c14ffaa0cc5c1d88cf48.jpg","8b114c804d280a8286dab6ce256b5973":"assets/8b114c804d280a8286dab6ce256b5973.jpg","8e89e3c501ccf6677828e99ee694b420":"assets/8e89e3c501ccf6677828e99ee694b420.jpg","8f3b598934d81a0146b2a9263173caee":"assets/8f3b598934d81a0146b2a9263173caee.jpg","9123128e50eadb16f20788fd879079c1":"assets/9123128e50eadb16f20788fd879079c1.jpg","96c8285f21dc51e42f7ae71b9c48f149":"assets/96c8285f21dc51e42f7ae71b9c48f149.jpg","978579b3633273f659dd3ace7827cce9":"assets/978579b3633273f659dd3ace7827cce9.jpg","9b207c2642d232eb04125640a439249c":"assets/9b207c2642d232eb04125640a439249c.jpg","a38a1e58aa57c4bab172241c0a82021c":"assets/a38a1e58aa57c4bab172241c0a82021c.jpg","a6c8846be87423e819f6ec29672f5276":"assets/a6c8846be87423e819f6ec29672f5276.png","aaf4081a0c8f1cf770797124b02cc60f":"assets/aaf4081a0c8f1cf770797124b02cc60f.jpg","af4c81b6ee2c950f364331e92ded96a5":"assets/af4c81b6ee2c950f364331e92ded96a5.jpg","afea967dfb212dffc12aea1da6a61b7c":"assets/afea967dfb212dffc12aea1da6a61b7c.jpg","b399162779fb79738c4527b2cf3dfe08":"assets/b399162779fb79738c4527b2cf3dfe08.jpg","b9d3dc9aadecc3247db0bb54b1cb666f":"assets/b9d3dc9aadecc3247db0bb54b1cb666f.jpg","cbb65982e09e1e77aea9ddb31c1d5538":"assets/cbb65982e09e1e77aea9ddb31c1d5538.jpg","cf1b92022e2c0021cd4096985bd6b2c5":"assets/cf1b92022e2c0021cd4096985bd6b2c5.jpg","d06686296d3414edebac3f80fbb033e3":"assets/d06686296d3414edebac3f80fbb033e3.png","dc4560731d6197ad8821c26b6e095095":"assets/dc4560731d6197ad8821c26b6e095095.jpg","dd1a0072a504cff3a1fb5785edade7fa":"assets/dd1a0072a504cff3a1fb5785edade7fa.jpg","ded49924f1af00ae822ea577865b0b9e":"assets/ded49924f1af00ae822ea577865b0b9e.jpg","e0bd46bd08776fa96c74870294df0875":"assets/e0bd46bd08776fa96c74870294df0875.jpg","e9c5a9b9cb7f39bc4b03dec07758d21c":"assets/e9c5a9b9cb7f39bc4b03dec07758d21c.jpg","fac6fabee88eda676e050990191a7cb7":"assets/fac6fabee88eda676e050990191a7cb7.jpg"};
 
 window.LogicM = class extends DCLogic {
-  constructor(p) { super(p); this.state = { tab: 'doga', zone: 'all', spot: 1, org: 'bostanci', way: 'yuruyus', pin: 'iskele', m: 0, v3: false, night3: false, faq: 0, grp: 'bride' }; this.setRoot = (el) => { this.rootEl = el; }; this.setCv = (el) => { this.cv = el; };  }
+  constructor(p) { super(p); this.state = { tab: 'doga', zone: 'all', spot: 1, org: 'bostanci', way: 'yuruyus', pin: 'iskele', m: 0, v3: false, night3: window.HL ? HL.isNight() : false, dark: window.HL ? HL.isNight() : false, live: null, now: Date.now(), faq: 0, grp: 'bride' }; this.setRoot = (el) => { this.rootEl = el; }; this.setCv = (el) => { this.cv = el; };  }
   componentDidMount() {
     if (typeof IntersectionObserver !== 'undefined') {
       this.io = new IntersectionObserver((es) => es.forEach((e) => { const v = e.target; if (e.isIntersecting) { v.muted = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); } else { v.pause(); } }), { threshold: 0.2 });
@@ -150,6 +150,11 @@ window.LogicM = class extends DCLogic {
     this.scan();
     this.startTimer();
     this.try3d = 0; this.mount3d();
+    if (window.HL) {
+      const pull = () => { this.wAt = Date.now(); HL.weather().then((w) => { if (w) this.setState({ live: w }); }); };
+      pull(); HL.applyNight(this.state.dark);
+      this.clock = setInterval(() => { const d = HL.isNight(); const up = { now: Date.now() }; if (!this.manualDark && d !== this.state.dark) { up.dark = d; HL.applyNight(d); if (!this.manual3) up.night3 = d; } this.setState(up); if (Date.now() - this.wAt > 900000) pull(); }, 30000);
+    }
   }
   mount3d() {
     if (this.api || !this.cv) return;
@@ -165,7 +170,7 @@ window.LogicM = class extends DCLogic {
     if (this.n3 !== s.night3) { this.n3 = s.night3; a.setNight(s.night3); }
   }
   componentDidUpdate() { this.scan(); this.sync3d(); }
-  componentWillUnmount() { if (this.io) this.io.disconnect(); clearInterval(this.timer); clearTimeout(this.t3d); if (this.api) this.api.dispose(); }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); clearInterval(this.timer); clearInterval(this.clock); clearTimeout(this.t3d); if (this.api) this.api.dispose(); }
   scan() {
     const root = this.rootEl || document;
     root.querySelectorAll('video').forEach((v) => {
@@ -178,6 +183,16 @@ window.LogicM = class extends DCLogic {
   renderVals() {
     const B = (id) => window.__A[id];
     const s = this.state;
+    const nowD = new Date(s.now), HLx = window.HL, lv = s.live;
+    const sunI = HLx ? HLx.sunLine(nowD) : null, nfK = HLx ? HLx.nextFerries('kabatas', 1, nowD)[0] : null, nfB = HLx ? HLx.nextFerries('bostanci', 1, nowD)[0] : null;
+    const live = { tgl: s.dark ? '☀ Gündüzü gör' : '☾ Geceyi gör', toggle: () => { this.manualDark = true; const d = !this.state.dark; if (window.HL) HL.applyNight(d); this.setState({ dark: d, night3: d }); },
+      time: HLx ? HLx.hhmm(HLx.parts(nowD).min) : '', mood: s.dark ? 'Adada akşam' : 'Adada gündüz',
+      temp: lv ? lv.temp + '°' : '·', desc: lv ? lv.desc : 'Yükleniyor',
+      sea: lv && lv.sea != null ? lv.sea + '°' : '·', seaSub: lv ? 'Rüzgâr ' + lv.wind + ' km/s' : 'Yükleniyor',
+      sunL: sunI ? sunI.label : '', sunT: sunI ? sunI.time : '', sunN: sunI ? sunI.note : '',
+      fK: nfK ? nfK.dep : '·', fKa: nfK ? (nfK.tomorrow ? 'Yarın · ' : '') + 'Büyükada ' + nfK.arr : '', fB: nfB ? nfB.dep : '·', fBa: nfB ? (nfB.tomorrow ? 'Yarın · ' : '') + 'Büyükada ' + nfB.arr : '' };
+    const iso = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    const bk = { in: iso(new Date(s.now + 86400000)), out: iso(new Date(s.now + 2 * 86400000)), min: iso(new Date(s.now)) };
     const tabSt = (on) => (on ? { bb: '#0F381D', fg: '#0F381D', fw: 500 } : { bb: 'transparent', fg: '#55605A', fw: 400 });
     const IMG = { garden: B('7d95e06ecbf6c14ffaa0cc5c1d88cf48'), sea: B('aaf4081a0c8f1cf770797124b02cc60f'), corner: B('b9d3dc9aadecc3247db0bb54b1cb666f'), jac: B('ded49924f1af00ae822ea577865b0b9e'), attic: B('b399162779fb79738c4527b2cf3dfe08'), lounge: B('00d0bb0d517370d01d10b89cbdc53294'), terrace: B('96c8285f21dc51e42f7ae71b9c48f149'), aerial: B('8b114c804d280a8286dab6ce256b5973'), room1: B('cbb65982e09e1e77aea9ddb31c1d5538'), room2: B('978579b3633273f659dd3ace7827cce9'), vista: B('9b207c2642d232eb04125640a439249c'), lawn: B('afea967dfb212dffc12aea1da6a61b7c') };
     const ZONES = [
@@ -209,6 +224,7 @@ window.LogicM = class extends DCLogic {
     const zoneBtns = ZONES.map((q) => Object.assign({ label: q.label, on: s.zone === q.id, pick: () => { const f = SPOTS.find((h) => h.zone === q.id); this.setState(f ? { zone: q.id, spot: f.no } : { zone: q.id }); } }, tabSt(s.zone === q.id)));
     const cur = SPOTS.find((h) => h.no === s.spot);
     const sel = Object.assign({}, cur, { area: !cur.room, num: (cur.no < 10 ? '0' : '') + cur.no, pos: cur.img === IMG.aerial ? '0% 100%' : '50% 50%' });
+    sel.look = () => { if (window.HL) HL.openPano({ src: cur.pano || cur.img, title: cur.name, sub: cur.where + ' · ' + cur.view }); };
     const ROOMS_ALL = [
       ['Presidential King Suit', 'Deniz', 26, 3, 'King + tek kişilik XL çekyat', ['Jakuzi', 'Mobilyalı balkon']],
       ['Presidential Suit', 'Deniz', 30, 2, 'King + tek kişilik XL çekyat', ['Jakuzi', 'Mobilyalı balkon']],
@@ -217,20 +233,22 @@ window.LogicM = class extends DCLogic {
       ['Family Stüdyo', 'Bahçe', 43, 4, 'King + tek kişilik XL çekyat', ['Mutfak', 'Oturma alanı']],
       ['Deluxe Oda', 'Deniz', 25, 2, 'Queen', []],
       ['Royal Oda', 'Deniz', 21, 2, 'Queen', ['Mobilyalı balkon']],
-      ['Superior Çift Kişilik Oda', 'Deniz', 25, 2, '[yatak tipi]', []],
-      ['Standart Çift Kişilik Oda', '[manzara]', 16, 2, 'Queen', []]
+      ['Superior Çift Kişilik Oda', 'Deniz', 25, 2, 'Çift kişilik', []],
+      ['Standart Çift Kişilik Oda', '', 16, 2, 'Queen', []]
     ];
     const roomsAll = ROOMS_ALL.map((r) => ({ name: r[0], view: r[1], m2: r[2], pax: r[3], bed: r[4], tags: r[5].map((t) => ({ t })), hasTags: r[5].length > 0, meta: r[2] + ' m² · ' + r[3] + ' kişi · ' + r[4] }));
+    const lastK = window.HL ? HL.lastFerry('kabatas', new Date(s.now)) : null, lastB = window.HL ? HL.lastFerry('bostanci', new Date(s.now)) : null;
+    const lastTxt = lastK && lastB ? ('Bugünkü tarifeye göre Kabataş’tan Büyükada’ya son vapur ' + lastK.dep + ', Büyükada’ya varışı ' + lastK.arr + '. Bostancı’dan son vapur ' + lastB.dep + ', varışı ' + lastB.arr + '. Saatler Şehir Hatları kış tarifesine göredir; özel motorların saatleri ayrıca sorulmalıdır.') : 'Sefer saatleri mevsime göre değişir.';
     const FAQ = [
       ['Adaya araçla gelebilir miyim?', 'Hayır, adada özel araç trafiğe kapalıdır. Aracınızı Bostancı ya da Kabataş iskelesi çevresindeki otoparklara bırakıp vapurla geçebilirsiniz. Hillora’da otopark yoktur.'],
-      ['İskeleden otele nasıl ulaşırım, bagajlar ne olacak?', 'Hillora iskeleye 1,1 km. Yürüyerek yaklaşık 14 dakika, akülü taksiyle 5 dakika. [Bagaj taşıma hizmeti bilgisi]'],
+      ['İskeleden otele nasıl ulaşırım, bagajlar ne olacak?', 'Hillora iskeleye 1,1 km. Yürüyerek yaklaşık 14 dakika, akülü taksiyle 5 dakika. Bagajınız varsa varış saatinizi önceden bildirin, karşılama ayarlanır.'],
       ['Giriş ve çıkış saatleri nedir?', 'Giriş 14:00’ten itibaren, çıkış 12:00’ye kadar.'],
       ['Çocuklar kalabilir mi?', 'Hillora 12 yaş ve üzeri misafirlere hizmet veren bir yetişkin tesisidir.'],
       ['Evcil hayvanımı getirebilir miyim?', 'Evcil hayvan kabul edilmemektedir.'],
       ['Ödemeyi nasıl yapıyorum?', 'Rezervasyonda toplam tutarın en az %50’si alınır. Kalanı Hillora’da, kredi kartı garantisiyle ya da mail order ile ödeyebilirsiniz.'],
       ['İptal koşulları nelerdir?', 'Girişten 60 gün öncesine kadar yapılan iptallerde ödemenin tamamı iade edilir. 59 ile 31 gün arasında %25, 30 ile 15 gün arasında %50 kesinti uygulanır. Son 14 günde yapılan iptallerde iade yapılmaz.'],
       ['Tesis engelli erişimine uygun mu?', 'Tesis, fiziksel engelli misafirlerin ihtiyaçlarını mimari açıdan karşılayamamaktadır. Ada ve Hillora yokuşlu, merdivenli bir arazide.'],
-      ['Son vapur kaçta?', 'Sefer saatleri mevsime göre değişir. Güncel saatler için Şehir Hatları ve Turyol tarifelerine bakabilirsiniz.']
+      ['Son vapur kaçta?', lastTxt]
     ];
     const faq = FAQ.map((f, i) => ({ q: f[0], a: f[1], open: s.faq === i, sign: s.faq === i ? '−' : '+', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }));
     const GRP = [['bride', 'Bride party'], ['dogum', 'Doğum günü'], ['ekip', 'Ekip toplantısı'], ['atolye', 'Atölye ve yoga'], ['diger', 'Diğer']];
@@ -248,8 +266,8 @@ window.LogicM = class extends DCLogic {
       { id: 'kadikoy', grp: 'Anadolu yakası', name: 'Kadıköy', x: 226, y: 122, big: '90', unit: 'dk', steps: [['vapur', 'Vapur ya da motor, adalara uğrayarak', '~90 dk']] },
       { id: 'kabatas', grp: 'Avrupa yakası', name: 'Kabataş', x: 182, y: 80, big: '110', unit: 'dk', steps: [['vapur', 'Şehir Hatları vapuru', '~110 dk']] },
       { id: 'eminonu', grp: 'Avrupa yakası', name: 'Eminönü', x: 146, y: 100, big: '90', unit: 'dk', steps: [['vapur', 'Turyol motoru', '~90 dk']] },
-      { id: 'saw', grp: 'Havalimanı', name: 'Sabiha Gökçen', x: 548, y: 150, big: '2', unit: 'aşama', steps: [['kara', 'Taksiyle Kartal iskelesine', '[süre]'], ['vapur', 'Prenstur motoruyla Büyükada’ya', '~25 dk']] },
-      { id: 'ist', grp: 'Havalimanı', name: 'İstanbul Havalimanı', x: 40, y: 34, big: '2', unit: 'aşama', steps: [['kara', 'Havaist ya da taksiyle Kabataş’a', '[süre]'], ['vapur', 'Şehir Hatları vapuruyla Büyükada’ya', '~110 dk']] }
+      { id: 'saw', grp: 'Havalimanı', name: 'Sabiha Gökçen', x: 548, y: 150, big: '2', unit: 'aşama', steps: [['kara', 'Taksiyle Kartal iskelesine', '~30 dk'], ['vapur', 'Prenstur motoruyla Büyükada’ya', '~25 dk']] },
+      { id: 'ist', grp: 'Havalimanı', name: 'İstanbul Havalimanı', x: 40, y: 34, big: '2', unit: 'aşama', steps: [['kara', 'Havaist ya da taksiyle Kabataş’a', '~75 dk'], ['vapur', 'Şehir Hatları vapuruyla Büyükada’ya', '~110 dk']] }
     ];
     const DEST = [372, 300];
     const sea = (o) => { const mx = (o.x + DEST[0]) / 2 - 10, my = Math.max(o.y, DEST[1]) - 20; return 'Q' + mx + ' ' + my + ' ' + DEST[0] + ' ' + DEST[1]; };
@@ -266,6 +284,13 @@ window.LogicM = class extends DCLogic {
     const ways = WAYS.map((w) => Object.assign({ label: w[1], on: s.way === w[0], pick: () => this.setState({ way: w[0] }) }, tabSt(s.way === w[0])));
     const cw = WAYS.find((w) => w[0] === s.way);
     const way = { label: cw[1], min: cw[2], text: cw[3] };
+    const SHK = { kabatas: 'kabatas', kadikoy: 'kadikoy', eminonu: 'eminonu', bostanci: 'bostanci', ist: 'kabatas' };
+    const fk = window.HL ? SHK[s.org] : null, wmin = parseInt(cw[2], 10);
+    const nf = fk ? HL.nextFerries(fk, 3, new Date(s.now)) : [];
+    const ferry0 = { has: nf.length > 0, from: fk ? HL.SH[fk].label : '', list: nf.map((f) => ({ dep: f.dep, arr: f.arr, door: HL.hhmm(f.arrMin + wmin), when: HL.waitTxt(f.wait, f.tomorrow) })),
+      way: way.label.toLocaleLowerCase('tr') + ' ' + parseInt(way.min, 10) + ' dk',
+      note: fk ? 'Şehir Hatları kış tarifesi, saat her dakika güncellenir. İskeleden Hillora’ya geçiş, aşağıda seçtiğiniz ulaşımla hesaplanır.' : 'Bu iskeleden özel motorlar kalkıyor; sefer saatlerini işletmeden teyit edin.' };
+    const ferry = Object.assign(ferry0, { first: ferry0.list[0] || {}, rest: ferry0.list.slice(1), lead: ferry0.list[0] && ferry0.list[0].when === 'Yarın' ? 'Bugün sefer kalmadı · yarın ilk vapurla' : 'Sıradaki vapura binerseniz' });
     const MOM = [
       { t: '07:30', title: 'Orman yolu', line: 'Kapıdan çıkıp yokuşu tırmanınca çam ormanı başlıyor. Adada araba yok; yolda bisikletliler ve kuş sesi.', v: 'v_kosu_drone' },
       { t: '09:30', title: 'Terasta kahvaltı', line: 'Sofra denize karşı kuruluyor. Çay demlenirken karşı kıyıda İstanbul uyanıyor.', v: 'kahvalti' },
@@ -318,7 +343,8 @@ window.LogicM = class extends DCLogic {
       { n: '05', title: 'Toplantı ve özel gün', img: B('17925fd9412da230aa30188e3ac0fb56') }
     ];
     return {
-      setRoot: this.setRoot, setCv: this.setCv, roomsAll, faq, grpOpts, reviews, v3: { fb: s.v3 ? 'none' : 'block', label: s.night3 ? 'Gündüz' : 'Akşam', ink: s.night3 ? '#F2EFE7' : '#0F381D', night: () => this.setState({ night3: !s.night3 }), reset: () => this.setState({ zone: 'all' }), hint: s.zone === 'all' ? 'Sürükleyip çevirin, numaraya dokunun' : ZONES.find((q) => q.id === s.zone).hint }, view, hotspots, zoneBtns, sel, groups: GROUPS, orgPins, org, ways, way, moments, mo,
+      live, ferry, bk, hero: { day: !s.dark, night: !!s.dark },
+      setRoot: this.setRoot, setCv: this.setCv, roomsAll, faq, grpOpts, reviews, v3: { fb: s.v3 ? 'none' : 'block', label: s.night3 ? 'Gündüz' : 'Akşam', ink: s.night3 ? '#F2EFE7' : '#0F381D', night: () => { this.manual3 = true; this.setState({ night3: !s.night3 }); }, reset: () => this.setState({ zone: 'all' }), hint: s.zone === 'all' ? 'Sürükleyip çevirin, numaraya dokunun' : ZONES.find((q) => q.id === s.zone).hint }, view, hotspots, zoneBtns, sel, groups: GROUPS, orgPins, org, ways, way, moments, mo,
       pins, pin: PINS.find((m) => m.id === s.pin), tabs, places: P[s.tab],
       purposes: PUR.map((x) => Object.assign({ vid: false }, x, { still: !x.vid })),
       packages: [
@@ -333,7 +359,7 @@ window.LogicM = class extends DCLogic {
 ;
 
 window.LogicD = class extends DCLogic {
-  constructor(p) { super(p); this.state = { tab: 'doga', zone: 'all', spot: 1, org: 'bostanci', way: 'yuruyus', pin: 'iskele', m: 0, v3: false, night3: false, faq: 0, grp: 'bride' }; this.setRoot = (el) => { this.rootEl = el; }; this.setCv = (el) => { this.cv = el; };  }
+  constructor(p) { super(p); this.state = { tab: 'doga', zone: 'all', spot: 1, org: 'bostanci', way: 'yuruyus', pin: 'iskele', m: 0, v3: false, night3: window.HL ? HL.isNight() : false, dark: window.HL ? HL.isNight() : false, live: null, now: Date.now(), faq: 0, grp: 'bride' }; this.setRoot = (el) => { this.rootEl = el; }; this.setCv = (el) => { this.cv = el; };  }
   componentDidMount() {
     if (typeof IntersectionObserver !== 'undefined') {
       this.io = new IntersectionObserver((es) => es.forEach((e) => { const v = e.target; if (e.isIntersecting) { v.muted = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); } else { v.pause(); } }), { threshold: 0.2 });
@@ -341,6 +367,11 @@ window.LogicD = class extends DCLogic {
     this.scan();
     this.startTimer();
     this.try3d = 0; this.mount3d();
+    if (window.HL) {
+      const pull = () => { this.wAt = Date.now(); HL.weather().then((w) => { if (w) this.setState({ live: w }); }); };
+      pull(); HL.applyNight(this.state.dark);
+      this.clock = setInterval(() => { const d = HL.isNight(); const up = { now: Date.now() }; if (!this.manualDark && d !== this.state.dark) { up.dark = d; HL.applyNight(d); if (!this.manual3) up.night3 = d; } this.setState(up); if (Date.now() - this.wAt > 900000) pull(); }, 30000);
+    }
   }
   mount3d() {
     if (this.api || !this.cv) return;
@@ -356,7 +387,7 @@ window.LogicD = class extends DCLogic {
     if (this.n3 !== s.night3) { this.n3 = s.night3; a.setNight(s.night3); }
   }
   componentDidUpdate() { this.scan(); this.sync3d(); }
-  componentWillUnmount() { if (this.io) this.io.disconnect(); clearInterval(this.timer); clearTimeout(this.t3d); if (this.api) this.api.dispose(); }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); clearInterval(this.timer); clearInterval(this.clock); clearTimeout(this.t3d); if (this.api) this.api.dispose(); }
   scan() {
     const root = this.rootEl || document;
     root.querySelectorAll('video').forEach((v) => {
@@ -369,6 +400,16 @@ window.LogicD = class extends DCLogic {
   renderVals() {
     const B = (id) => window.__A[id];
     const s = this.state;
+    const nowD = new Date(s.now), HLx = window.HL, lv = s.live;
+    const sunI = HLx ? HLx.sunLine(nowD) : null, nfK = HLx ? HLx.nextFerries('kabatas', 1, nowD)[0] : null, nfB = HLx ? HLx.nextFerries('bostanci', 1, nowD)[0] : null;
+    const live = { tgl: s.dark ? '☀ Gündüzü gör' : '☾ Geceyi gör', toggle: () => { this.manualDark = true; const d = !this.state.dark; if (window.HL) HL.applyNight(d); this.setState({ dark: d, night3: d }); },
+      time: HLx ? HLx.hhmm(HLx.parts(nowD).min) : '', mood: s.dark ? 'Adada akşam' : 'Adada gündüz',
+      temp: lv ? lv.temp + '°' : '·', desc: lv ? lv.desc : 'Yükleniyor',
+      sea: lv && lv.sea != null ? lv.sea + '°' : '·', seaSub: lv ? 'Rüzgâr ' + lv.wind + ' km/s' : 'Yükleniyor',
+      sunL: sunI ? sunI.label : '', sunT: sunI ? sunI.time : '', sunN: sunI ? sunI.note : '',
+      fK: nfK ? nfK.dep : '·', fKa: nfK ? (nfK.tomorrow ? 'Yarın · ' : '') + 'Büyükada ' + nfK.arr : '', fB: nfB ? nfB.dep : '·', fBa: nfB ? (nfB.tomorrow ? 'Yarın · ' : '') + 'Büyükada ' + nfB.arr : '' };
+    const iso = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    const bk = { in: iso(new Date(s.now + 86400000)), out: iso(new Date(s.now + 2 * 86400000)), min: iso(new Date(s.now)) };
     const tabSt = (on) => (on ? { bb: '#0F381D', fg: '#0F381D', fw: 500 } : { bb: 'transparent', fg: '#55605A', fw: 400 });
     const IMG = { garden: B('7d95e06ecbf6c14ffaa0cc5c1d88cf48'), sea: B('aaf4081a0c8f1cf770797124b02cc60f'), corner: B('b9d3dc9aadecc3247db0bb54b1cb666f'), jac: B('ded49924f1af00ae822ea577865b0b9e'), attic: B('b399162779fb79738c4527b2cf3dfe08'), lounge: B('00d0bb0d517370d01d10b89cbdc53294'), terrace: B('96c8285f21dc51e42f7ae71b9c48f149'), aerial: B('8b114c804d280a8286dab6ce256b5973'), room1: B('cbb65982e09e1e77aea9ddb31c1d5538'), room2: B('978579b3633273f659dd3ace7827cce9'), vista: B('9b207c2642d232eb04125640a439249c'), lawn: B('afea967dfb212dffc12aea1da6a61b7c') };
     const ZONES = [
@@ -400,6 +441,7 @@ window.LogicD = class extends DCLogic {
     const zoneBtns = ZONES.map((q) => Object.assign({ label: q.label, on: s.zone === q.id, pick: () => { const f = SPOTS.find((h) => h.zone === q.id); this.setState(f ? { zone: q.id, spot: f.no } : { zone: q.id }); } }, tabSt(s.zone === q.id)));
     const cur = SPOTS.find((h) => h.no === s.spot);
     const sel = Object.assign({}, cur, { area: !cur.room, num: (cur.no < 10 ? '0' : '') + cur.no, pos: cur.img === IMG.aerial ? '0% 100%' : '50% 50%' });
+    sel.look = () => { if (window.HL) HL.openPano({ src: cur.pano || cur.img, title: cur.name, sub: cur.where + ' · ' + cur.view }); };
     const ROOMS_ALL = [
       ['Presidential King Suit', 'Deniz', 26, 3, 'King + tek kişilik XL çekyat', ['Jakuzi', 'Mobilyalı balkon']],
       ['Presidential Suit', 'Deniz', 30, 2, 'King + tek kişilik XL çekyat', ['Jakuzi', 'Mobilyalı balkon']],
@@ -408,20 +450,22 @@ window.LogicD = class extends DCLogic {
       ['Family Stüdyo', 'Bahçe', 43, 4, 'King + tek kişilik XL çekyat', ['Mutfak', 'Oturma alanı']],
       ['Deluxe Oda', 'Deniz', 25, 2, 'Queen', []],
       ['Royal Oda', 'Deniz', 21, 2, 'Queen', ['Mobilyalı balkon']],
-      ['Superior Çift Kişilik Oda', 'Deniz', 25, 2, '[yatak tipi]', []],
-      ['Standart Çift Kişilik Oda', '[manzara]', 16, 2, 'Queen', []]
+      ['Superior Çift Kişilik Oda', 'Deniz', 25, 2, 'Çift kişilik', []],
+      ['Standart Çift Kişilik Oda', '', 16, 2, 'Queen', []]
     ];
     const roomsAll = ROOMS_ALL.map((r) => ({ name: r[0], view: r[1], m2: r[2], pax: r[3], bed: r[4], tags: r[5].map((t) => ({ t })), hasTags: r[5].length > 0, meta: r[2] + ' m² · ' + r[3] + ' kişi · ' + r[4] }));
+    const lastK = window.HL ? HL.lastFerry('kabatas', new Date(s.now)) : null, lastB = window.HL ? HL.lastFerry('bostanci', new Date(s.now)) : null;
+    const lastTxt = lastK && lastB ? ('Bugünkü tarifeye göre Kabataş’tan Büyükada’ya son vapur ' + lastK.dep + ', Büyükada’ya varışı ' + lastK.arr + '. Bostancı’dan son vapur ' + lastB.dep + ', varışı ' + lastB.arr + '. Saatler Şehir Hatları kış tarifesine göredir; özel motorların saatleri ayrıca sorulmalıdır.') : 'Sefer saatleri mevsime göre değişir.';
     const FAQ = [
       ['Adaya araçla gelebilir miyim?', 'Hayır, adada özel araç trafiğe kapalıdır. Aracınızı Bostancı ya da Kabataş iskelesi çevresindeki otoparklara bırakıp vapurla geçebilirsiniz. Hillora’da otopark yoktur.'],
-      ['İskeleden otele nasıl ulaşırım, bagajlar ne olacak?', 'Hillora iskeleye 1,1 km. Yürüyerek yaklaşık 14 dakika, akülü taksiyle 5 dakika. [Bagaj taşıma hizmeti bilgisi]'],
+      ['İskeleden otele nasıl ulaşırım, bagajlar ne olacak?', 'Hillora iskeleye 1,1 km. Yürüyerek yaklaşık 14 dakika, akülü taksiyle 5 dakika. Bagajınız varsa varış saatinizi önceden bildirin, karşılama ayarlanır.'],
       ['Giriş ve çıkış saatleri nedir?', 'Giriş 14:00’ten itibaren, çıkış 12:00’ye kadar.'],
       ['Çocuklar kalabilir mi?', 'Hillora 12 yaş ve üzeri misafirlere hizmet veren bir yetişkin tesisidir.'],
       ['Evcil hayvanımı getirebilir miyim?', 'Evcil hayvan kabul edilmemektedir.'],
       ['Ödemeyi nasıl yapıyorum?', 'Rezervasyonda toplam tutarın en az %50’si alınır. Kalanı Hillora’da, kredi kartı garantisiyle ya da mail order ile ödeyebilirsiniz.'],
       ['İptal koşulları nelerdir?', 'Girişten 60 gün öncesine kadar yapılan iptallerde ödemenin tamamı iade edilir. 59 ile 31 gün arasında %25, 30 ile 15 gün arasında %50 kesinti uygulanır. Son 14 günde yapılan iptallerde iade yapılmaz.'],
       ['Tesis engelli erişimine uygun mu?', 'Tesis, fiziksel engelli misafirlerin ihtiyaçlarını mimari açıdan karşılayamamaktadır. Ada ve Hillora yokuşlu, merdivenli bir arazide.'],
-      ['Son vapur kaçta?', 'Sefer saatleri mevsime göre değişir. Güncel saatler için Şehir Hatları ve Turyol tarifelerine bakabilirsiniz.']
+      ['Son vapur kaçta?', lastTxt]
     ];
     const faq = FAQ.map((f, i) => ({ q: f[0], a: f[1], open: s.faq === i, sign: s.faq === i ? '−' : '+', toggle: () => this.setState({ faq: s.faq === i ? -1 : i }) }));
     const GRP = [['bride', 'Bride party'], ['dogum', 'Doğum günü'], ['ekip', 'Ekip toplantısı'], ['atolye', 'Atölye ve yoga'], ['diger', 'Diğer']];
@@ -439,8 +483,8 @@ window.LogicD = class extends DCLogic {
       { id: 'kadikoy', grp: 'Anadolu yakası', name: 'Kadıköy', x: 226, y: 122, big: '90', unit: 'dk', steps: [['vapur', 'Vapur ya da motor, adalara uğrayarak', '~90 dk']] },
       { id: 'kabatas', grp: 'Avrupa yakası', name: 'Kabataş', x: 182, y: 80, big: '110', unit: 'dk', steps: [['vapur', 'Şehir Hatları vapuru', '~110 dk']] },
       { id: 'eminonu', grp: 'Avrupa yakası', name: 'Eminönü', x: 146, y: 100, big: '90', unit: 'dk', steps: [['vapur', 'Turyol motoru', '~90 dk']] },
-      { id: 'saw', grp: 'Havalimanı', name: 'Sabiha Gökçen', x: 548, y: 150, big: '2', unit: 'aşama', steps: [['kara', 'Taksiyle Kartal iskelesine', '[süre]'], ['vapur', 'Prenstur motoruyla Büyükada’ya', '~25 dk']] },
-      { id: 'ist', grp: 'Havalimanı', name: 'İstanbul Havalimanı', x: 40, y: 34, big: '2', unit: 'aşama', steps: [['kara', 'Havaist ya da taksiyle Kabataş’a', '[süre]'], ['vapur', 'Şehir Hatları vapuruyla Büyükada’ya', '~110 dk']] }
+      { id: 'saw', grp: 'Havalimanı', name: 'Sabiha Gökçen', x: 548, y: 150, big: '2', unit: 'aşama', steps: [['kara', 'Taksiyle Kartal iskelesine', '~30 dk'], ['vapur', 'Prenstur motoruyla Büyükada’ya', '~25 dk']] },
+      { id: 'ist', grp: 'Havalimanı', name: 'İstanbul Havalimanı', x: 40, y: 34, big: '2', unit: 'aşama', steps: [['kara', 'Havaist ya da taksiyle Kabataş’a', '~75 dk'], ['vapur', 'Şehir Hatları vapuruyla Büyükada’ya', '~110 dk']] }
     ];
     const DEST = [372, 300];
     const sea = (o) => { const mx = (o.x + DEST[0]) / 2 - 10, my = Math.max(o.y, DEST[1]) - 20; return 'Q' + mx + ' ' + my + ' ' + DEST[0] + ' ' + DEST[1]; };
@@ -457,6 +501,13 @@ window.LogicD = class extends DCLogic {
     const ways = WAYS.map((w) => Object.assign({ label: w[1], on: s.way === w[0], pick: () => this.setState({ way: w[0] }) }, tabSt(s.way === w[0])));
     const cw = WAYS.find((w) => w[0] === s.way);
     const way = { label: cw[1], min: cw[2], text: cw[3] };
+    const SHK = { kabatas: 'kabatas', kadikoy: 'kadikoy', eminonu: 'eminonu', bostanci: 'bostanci', ist: 'kabatas' };
+    const fk = window.HL ? SHK[s.org] : null, wmin = parseInt(cw[2], 10);
+    const nf = fk ? HL.nextFerries(fk, 3, new Date(s.now)) : [];
+    const ferry0 = { has: nf.length > 0, from: fk ? HL.SH[fk].label : '', list: nf.map((f) => ({ dep: f.dep, arr: f.arr, door: HL.hhmm(f.arrMin + wmin), when: HL.waitTxt(f.wait, f.tomorrow) })),
+      way: way.label.toLocaleLowerCase('tr') + ' ' + parseInt(way.min, 10) + ' dk',
+      note: fk ? 'Şehir Hatları kış tarifesi, saat her dakika güncellenir. İskeleden Hillora’ya geçiş, aşağıda seçtiğiniz ulaşımla hesaplanır.' : 'Bu iskeleden özel motorlar kalkıyor; sefer saatlerini işletmeden teyit edin.' };
+    const ferry = Object.assign(ferry0, { first: ferry0.list[0] || {}, rest: ferry0.list.slice(1), lead: ferry0.list[0] && ferry0.list[0].when === 'Yarın' ? 'Bugün sefer kalmadı · yarın ilk vapurla' : 'Sıradaki vapura binerseniz' });
     const MOM = [
       { t: '07:30', title: 'Orman yolu', line: 'Kapıdan çıkıp yokuşu tırmanınca çam ormanı başlıyor. Adada araba yok; yolda bisikletliler ve kuş sesi.', v: 'v_kosu_drone' },
       { t: '09:30', title: 'Terasta kahvaltı', line: 'Sofra denize karşı kuruluyor. Çay demlenirken karşı kıyıda İstanbul uyanıyor.', v: 'kahvalti' },
@@ -509,7 +560,8 @@ window.LogicD = class extends DCLogic {
       { n: '05', title: 'Toplantı ve özel gün', img: B('17925fd9412da230aa30188e3ac0fb56') }
     ];
     return {
-      setRoot: this.setRoot, setCv: this.setCv, roomsAll, faq, grpOpts, reviews, v3: { fb: s.v3 ? 'none' : 'block', label: s.night3 ? 'Gündüz' : 'Akşam', ink: s.night3 ? '#F2EFE7' : '#0F381D', night: () => this.setState({ night3: !s.night3 }), reset: () => this.setState({ zone: 'all' }), hint: s.zone === 'all' ? 'Sürükleyip çevirin, numaraya dokunun' : ZONES.find((q) => q.id === s.zone).hint }, view, hotspots, zoneBtns, sel, groups: GROUPS, orgPins, org, ways, way, moments, mo,
+      live, ferry, bk, hero: { day: !s.dark, night: !!s.dark },
+      setRoot: this.setRoot, setCv: this.setCv, roomsAll, faq, grpOpts, reviews, v3: { fb: s.v3 ? 'none' : 'block', label: s.night3 ? 'Gündüz' : 'Akşam', ink: s.night3 ? '#F2EFE7' : '#0F381D', night: () => { this.manual3 = true; this.setState({ night3: !s.night3 }); }, reset: () => this.setState({ zone: 'all' }), hint: s.zone === 'all' ? 'Sürükleyip çevirin, numaraya dokunun' : ZONES.find((q) => q.id === s.zone).hint }, view, hotspots, zoneBtns, sel, groups: GROUPS, orgPins, org, ways, way, moments, mo,
       pins, pin: PINS.find((m) => m.id === s.pin), tabs, places: P[s.tab],
       purposes: PUR.map((x) => Object.assign({ vid: false }, x, { still: !x.vid })),
       packages: [
