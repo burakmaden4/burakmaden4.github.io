@@ -57,7 +57,6 @@ input::placeholder{color:#6F7A74}
 @keyframes qf{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}.q1{animation:qf 14s infinite}.q2{animation:qf 14s infinite;animation-delay:-7s}
 @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}.kb{animation:kb 1.6s cubic-bezier(.2,.8,.2,1) both}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.q2{opacity:0}}
-.adr img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.adr:hover img{transform:scale(1.04)}
 </style>
 </helmet>
 <div ref="{{setRoot}}" style="position: relative; margin: 0 auto; width: 390px; background: #FCFBF8; color: #1A2620; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 15px; line-height: 1.7; overflow: hidden">
@@ -72,7 +71,7 @@ input::placeholder{color:#6F7A74}
 <nav aria-label="Dil" style="display: flex; gap: 2px"><a href="#" class="l" style="color: #FCFBF8; text-decoration: none; padding: 14px 4px; letter-spacing: 0.12em; border-bottom: 1px solid #FCFBF8; padding-bottom: 2px">TR</a><a href="#" class="l" style="color: rgba(252,251,248,0.7); text-decoration: none; padding: 14px 4px; letter-spacing: 0.12em">EN</a><a href="#" class="l" style="color: rgba(252,251,248,0.7); text-decoration: none; padding: 14px 4px; letter-spacing: 0.12em">DE</a><a href="#" class="l" style="color: rgba(252,251,248,0.7); text-decoration: none; padding: 14px 4px; letter-spacing: 0.12em">RU</a></nav>
 </header>
 <div style="position: absolute; left: 24px; right: 24px; bottom: 74px; color: #FCFBF8">
-<div class="l" style="display: flex; align-items: center; gap: 16px; color: #FCFBF8; letter-spacing: 0.2em"><a href="#odalar" aria-current="page" style="color: #FCFBF8; text-decoration: none; border-bottom: 1px solid #FCFBF8; padding: 14px 0 4px">Büyükada</a><a href="urla/" style="color: #FCFBF8; text-decoration: none; padding: 14px 0 4px; border-bottom: 1px solid rgba(252,251,248,0.0)">Urla</a><a href="selimiye/" style="color: #FCFBF8; text-decoration: none; padding: 14px 0 4px; border-bottom: 1px solid rgba(252,251,248,0.0)">Selimiye</a></div>
+<div class="l" style="display: flex; align-items: center; gap: 16px; color: #FCFBF8; letter-spacing: 0.2em"><a href="#adresler" data-adres="buyukada" aria-current="page" style="color: #FCFBF8; text-decoration: none; border-bottom: 1px solid #FCFBF8; padding: 14px 0 4px">Büyükada</a><a href="urla/" data-adres="urla" style="color: #FCFBF8; text-decoration: none; padding: 14px 0 4px; border-bottom: 1px solid rgba(252,251,248,0.0)">Urla</a><a href="selimiye/" data-adres="selimiye" style="color: #FCFBF8; text-decoration: none; padding: 14px 0 4px; border-bottom: 1px solid rgba(252,251,248,0.0)">Selimiye</a></div>
 <h1 class="d" style="margin: 18px 0 16px; font-size: 52px; line-height: 0.98">Şehre yakın,<br><em style="font-style: italic">gürültüsüne uzak.</em></h1>
 <p style="margin: 0 0 24px; font-size: 15px; line-height: 1.6; color: rgba(252,251,248,0.88); max-width: 300px">Nizam'ın köşkleri arasında, ormanla denizin buluştuğu yamaçta dokuz oda.</p>
 <a href="#" style="display: inline-flex; align-items: center; gap: 12px; color: #FCFBF8; text-decoration: none; min-height: 44px"><span style="position: relative; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(252,251,248,0.7); display: flex; align-items: center; justify-content: center"><span class="ping" style="position: absolute; inset: -1px; border-radius: 50%; border: 1px solid #FCFBF8"></span><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg></span><span class="l" style="color: #FCFBF8">Filmi sesli izle</span></a>
@@ -95,32 +94,7 @@ input::placeholder{color:#6F7A74}
 </section>
 
 <!-- ADRESLER -->
-<section id="adresler" style="padding: 80px 0 0">
-<div style="padding: 0 24px"><div class="l" style="color: #6B542E">Hillora adresleri</div><h2 class="d" style="margin: 14px 0 28px; font-size: 46px; line-height: 1; color: #0F381D">Bir Hillora,<br><em>üç adres.</em></h2></div>
-<div class="hs" style="gap: 14px; padding: 0 24px">
-<a href="#odalar" class="adr" style="flex: 0 0 292px; display: block; min-width: 0; text-decoration: none; color: #1A2620">
-<div style="position: relative; height: 360px; overflow: hidden"><img src="../hillora/assets/8b114c804d280a8286dab6ce256b5973.jpg" alt="Hillora Büyükada" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display: block"><span class="l" style="position: absolute; left: 16px; top: 16px; padding: 7px 12px; background: #FFFFFF; color: #0F381D; letter-spacing: 0.16em">Buradasınız</span></div>
-<div class="l" style="color: #6B542E; margin-top: 22px; letter-spacing: 0.2em">Adalar · İstanbul</div>
-<div class="d" style="margin-top: 8px; font-size: 34px; line-height: 1.05; color: #0F381D; font-weight: 400">Büyükada</div>
-<p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #55605A; max-width: 340px">Nizam yamacında, ormanla denizin arasında dokuz oda.</p>
-<span class="lk">Odaları gör</span>
-</a>
-<a href="urla/" class="adr" style="flex: 0 0 292px; display: block; min-width: 0; text-decoration: none; color: #1A2620">
-<div style="position: relative; height: 360px; overflow: hidden"><img src="../hillora/assets/urla-avlu.jpg" alt="Hillora Urla" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block"><span class="l" style="position: absolute; left: 16px; top: 16px; padding: 7px 12px; background: #0F381D; color: #FCFBF8; letter-spacing: 0.16em">Yakında</span></div>
-<div class="l" style="color: #6B542E; margin-top: 22px; letter-spacing: 0.2em">Urla · İzmir</div>
-<div class="d" style="margin-top: 8px; font-size: 34px; line-height: 1.05; color: #0F381D; font-weight: 400">Urla</div>
-<p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #55605A; max-width: 340px">Sanat Sokağı’nda, avlusu kendine ait beyaz bir ev.</p>
-<span class="lk">Hillora Urla’yı keşfet</span>
-</a>
-<a href="selimiye/" class="adr" style="flex: 0 0 292px; display: block; min-width: 0; text-decoration: none; color: #1A2620">
-<div style="position: relative; height: 360px; overflow: hidden"><img src="../hillora/assets/selimiye-havuz.jpg" alt="Hillora Selimiye" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 42% 50%; display: block"><span class="l" style="position: absolute; left: 16px; top: 16px; padding: 7px 12px; background: #0F381D; color: #FCFBF8; letter-spacing: 0.16em">Yakında</span></div>
-<div class="l" style="color: #6B542E; margin-top: 22px; letter-spacing: 0.2em">Marmaris · Muğla</div>
-<div class="d" style="margin-top: 8px; font-size: 34px; line-height: 1.05; color: #0F381D; font-weight: 400">Selimiye</div>
-<p style="margin: 10px 0 0; font-size: 14px; line-height: 1.6; color: #55605A; max-width: 340px">Koyun hemen gerisinde, zeytinlerin arasında havuzlu bir bahçe.</p>
-<span class="lk">Hillora Selimiye’yi keşfet</span>
-</a>
-</div>
-</section>
+<section id="adresler" aria-label="Hillora adresleri" style="padding: 72px 0 0"><div data-adresler=""></div></section>
 
 <!-- BİR GÜN -->
 <section style="padding: 88px 0 0">
@@ -344,7 +318,7 @@ input::placeholder{color:#6F7A74}
 <div style="margin-top: 36px"><div class="l" style="color: #C9B78F">Acenteler · 2027 kataloğu</div><div style="display: flex; gap: 22px; margin-top: 12px"><a href="#" class="lk" style="color: #FCFBF8">TR</a><a href="#" class="lk" style="color: #FCFBF8">EN</a><a href="#" class="lk" style="color: #FCFBF8">DE</a><a href="#" class="lk" style="color: #FCFBF8">RU</a></div></div>
 <div style="margin-top: 36px; font-size: 13px; line-height: 1.8">Nizam Mah. Türkoğlu Sk. No: 24<br>34970 Büyükada, Adalar / İstanbul<br>0216 382 12 12 · WhatsApp +90 552 175 12 12</div>
 <div class="l" style="margin-top: 26px; color: rgba(252,251,248,0.6); letter-spacing: 0.14em; line-height: 2">KVKK · Çerezler · Mesafeli satış · İptal koşulları</div>
-<div style="margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(252,251,248,0.2); font-size: 12px; line-height: 1.8; color: rgba(252,251,248,0.7)">T.C. Kültür ve Turizm Bakanlığı Turizm İşletme Belgesi No: G_24786 · 12 yaş üstü yetişkin tesisi<br>Visa · Mastercard · Troy · 3D Secure ile güvenli ödeme</div>
+<div style="margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(252,251,248,0.2); font-size: 12px; line-height: 1.8; color: rgba(252,251,248,0.7)">T.C. Kültür ve Turizm Bakanlığı Turizm İşletme Belgesi No: G_24786 · 12 yaş üstü yetişkin tesisi<br>Visa · Mastercard · Troy · 3D Secure ile güvenli ödeme · Arazi verisi: Mapzen, USGS, NOAA</div>
 </footer>
 
 <div style="position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; height: 72px; background: #FCFBF8; border-top: 1px solid rgba(15,56,29,0.18); display: flex; align-items: center; gap: 10px; padding: 0 12px"><a href="https://wa.me/905521751212?text=Merhaba%2C%20Hillora%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="l" aria-label="WhatsApp ile yazın" style="flex: 1; height: 50px; border: 1px solid #0F381D; color: #0F381D; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 1.8 1.7 3.6 3.6 4.5l1.2-1.1 2 .9c-.2 1-1 1.7-2 1.7-3.2-.2-6-3-6.2-6.2 0-1 .7-1.8 1.7-2l.9 2z"/></svg>WhatsApp</a><a href="https://hillora.rezervasyonal.com/" class="l" style="flex: 1.4; height: 50px; background: #0F381D; color: #FCFBF8; display: flex; align-items: center; justify-content: center; text-decoration: none">Rezervasyon</a></div>
@@ -374,7 +348,6 @@ input::placeholder{color:#6F7A74}
 @keyframes qf{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}.q1{animation:qf 14s infinite}.q2{animation:qf 14s infinite;animation-delay:-7s}
 @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}.kb{animation:kb 1.6s cubic-bezier(.2,.8,.2,1) both}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.q2{opacity:0}}
-.adr img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.adr:hover img{transform:scale(1.04)}
 </style>
 </helmet>
 <div ref="{{setRoot}}" style="position: relative; margin: 0 auto; width: 1440px; background: #FCFBF8; color: #1A2620; font-family: 'Jost', sans-serif; font-weight: 300; font-size: 16px; line-height: 1.7; overflow: hidden">
@@ -397,7 +370,7 @@ input::placeholder{color:#6F7A74}
 <div style="display: flex; justify-content: flex-end; align-items: center; gap: 28px"><nav aria-label="Dil" style="display: flex; gap: 14px"><a href="#" class="l" style="color: #FCFBF8; text-decoration: none; border-bottom: 1px solid #FCFBF8; padding-bottom: 2px">TR</a><a href="#" class="l" style="color: rgba(252,251,248,0.7); text-decoration: none">EN</a><a href="#" class="l" style="color: rgba(252,251,248,0.7); text-decoration: none">DE</a><a href="#" class="l" style="color: rgba(252,251,248,0.7); text-decoration: none">RU</a></nav><a href="#" class="l" style="height: 48px; padding: 0 26px; border: 1px solid #FCFBF8; color: #FCFBF8; display: flex; align-items: center; text-decoration: none">Rezervasyon</a></div>
 </header>
 <div style="position: absolute; left: 64px; right: 64px; bottom: 64px; display: flex; align-items: flex-end; justify-content: space-between; color: #FCFBF8">
-<div><div class="l" style="display: flex; align-items: center; gap: 26px; color: #FCFBF8"><a href="#odalar" aria-current="page" style="color: #FCFBF8; text-decoration: none; border-bottom: 1px solid #FCFBF8; padding: 8px 0 5px">Büyükada</a><a href="urla/" style="color: #FCFBF8; text-decoration: none; padding: 8px 0 5px; border-bottom: 1px solid rgba(252,251,248,0.0)">Urla</a><a href="selimiye/" style="color: #FCFBF8; text-decoration: none; padding: 8px 0 5px; border-bottom: 1px solid rgba(252,251,248,0.0)">Selimiye</a></div><h1 class="d" style="margin: 22px 0 0; font-size: 104px; line-height: 0.95">Şehre yakın,<br><em>gürültüsüne uzak.</em></h1></div>
+<div><div class="l" style="display: flex; align-items: center; gap: 26px; color: #FCFBF8"><a href="#adresler" data-adres="buyukada" aria-current="page" style="color: #FCFBF8; text-decoration: none; border-bottom: 1px solid #FCFBF8; padding: 8px 0 5px">Büyükada</a><a href="urla/" data-adres="urla" style="color: #FCFBF8; text-decoration: none; padding: 8px 0 5px; border-bottom: 1px solid rgba(252,251,248,0.0)">Urla</a><a href="selimiye/" data-adres="selimiye" style="color: #FCFBF8; text-decoration: none; padding: 8px 0 5px; border-bottom: 1px solid rgba(252,251,248,0.0)">Selimiye</a></div><h1 class="d" style="margin: 22px 0 0; font-size: 104px; line-height: 0.95">Şehre yakın,<br><em>gürültüsüne uzak.</em></h1></div>
 <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 26px; padding-bottom: 12px"><p style="margin: 0; width: 330px; text-align: right; color: rgba(252,251,248,0.88)">Nizam'ın köşkleri arasında, ormanla denizin buluştuğu yamaçta dokuz oda.</p><a href="#" style="display: inline-flex; align-items: center; gap: 14px; color: #FCFBF8; text-decoration: none"><span class="l" style="color: #FCFBF8">Filmi sesli izle</span><span style="position: relative; width: 52px; height: 52px; border-radius: 50%; border: 1px solid rgba(252,251,248,0.7); display: flex; align-items: center; justify-content: center"><span class="ping" style="position: absolute; inset: -1px; border-radius: 50%; border: 1px solid #FCFBF8"></span><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg></span></a></div>
 </div>
 <div aria-hidden="true" style="position: absolute; left: 50%; bottom: 0; width: 1px; height: 56px; background: rgba(252,251,248,0.25); overflow: hidden"><span class="drop" style="display: block; width: 1px; height: 20px; background: #FCFBF8"></span></div>
@@ -416,32 +389,7 @@ input::placeholder{color:#6F7A74}
 </section>
 
 <!-- ADRESLER -->
-<section id="adresler" style="padding: 130px 120px 0">
-<div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 48px"><div><div class="l" style="color: #6B542E">Hillora adresleri</div><h2 class="d" style="margin: 18px 0 0; font-size: 84px; line-height: 0.98; color: #0F381D">Bir Hillora, <em>üç adres.</em></h2></div><p style="margin: 0; width: 340px; color: #55605A">Büyükada’da başlayan Hillora, Urla ve Selimiye ile Ege’ye uzanıyor.</p></div>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
-<a href="#odalar" class="adr" style="display: block; min-width: 0; text-decoration: none; color: #1A2620">
-<div style="position: relative; height: 500px; overflow: hidden"><img src="../hillora/assets/8b114c804d280a8286dab6ce256b5973.jpg" alt="Hillora Büyükada" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display: block"><span class="l" style="position: absolute; left: 16px; top: 16px; padding: 7px 12px; background: #FFFFFF; color: #0F381D; letter-spacing: 0.16em">Buradasınız</span></div>
-<div class="l" style="color: #6B542E; margin-top: 22px; letter-spacing: 0.2em">Adalar · İstanbul</div>
-<div class="d" style="margin-top: 8px; font-size: 46px; line-height: 1.05; color: #0F381D; font-weight: 400">Büyükada</div>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55605A; max-width: 340px">Nizam yamacında, ormanla denizin arasında dokuz oda.</p>
-<span class="lk">Odaları gör</span>
-</a>
-<a href="urla/" class="adr" style="display: block; min-width: 0; text-decoration: none; color: #1A2620">
-<div style="position: relative; height: 500px; overflow: hidden"><img src="../hillora/assets/urla-avlu.jpg" alt="Hillora Urla" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block"><span class="l" style="position: absolute; left: 16px; top: 16px; padding: 7px 12px; background: #0F381D; color: #FCFBF8; letter-spacing: 0.16em">Yakında</span></div>
-<div class="l" style="color: #6B542E; margin-top: 22px; letter-spacing: 0.2em">Urla · İzmir</div>
-<div class="d" style="margin-top: 8px; font-size: 46px; line-height: 1.05; color: #0F381D; font-weight: 400">Urla</div>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55605A; max-width: 340px">Sanat Sokağı’nda, avlusu kendine ait beyaz bir ev.</p>
-<span class="lk">Hillora Urla’yı keşfet</span>
-</a>
-<a href="selimiye/" class="adr" style="display: block; min-width: 0; text-decoration: none; color: #1A2620">
-<div style="position: relative; height: 500px; overflow: hidden"><img src="../hillora/assets/selimiye-havuz.jpg" alt="Hillora Selimiye" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; object-position: 42% 50%; display: block"><span class="l" style="position: absolute; left: 16px; top: 16px; padding: 7px 12px; background: #0F381D; color: #FCFBF8; letter-spacing: 0.16em">Yakında</span></div>
-<div class="l" style="color: #6B542E; margin-top: 22px; letter-spacing: 0.2em">Marmaris · Muğla</div>
-<div class="d" style="margin-top: 8px; font-size: 46px; line-height: 1.05; color: #0F381D; font-weight: 400">Selimiye</div>
-<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #55605A; max-width: 340px">Koyun hemen gerisinde, zeytinlerin arasında havuzlu bir bahçe.</p>
-<span class="lk">Hillora Selimiye’yi keşfet</span>
-</a>
-</div>
-</section>
+<section id="adresler" aria-label="Hillora adresleri" style="padding: 24px 0 0"><div data-adresler="" style="height: 900px"></div></section>
 
 <!-- BİR GÜN -->
 <section style="padding: 150px 120px 0; display: grid; grid-template-columns: minmax(0, 1fr) 520px; column-gap: 110px; align-items: center">
@@ -666,14 +614,15 @@ input::placeholder{color:#6F7A74}
 <nav aria-label="Hillora" style="grid-column: span 2; display: flex; flex-direction: column; gap: 12px; font-size: 15px"><div class="l" style="color: #C9B78F; margin-bottom: 6px">Hillora</div><a href="#" style="color: #FCFBF8; text-decoration: none">Hakkında</a><a href="#" style="color: #FCFBF8; text-decoration: none">Kariyer</a><a href="#" style="color: #FCFBF8; text-decoration: none">Toplantı ve özel gün</a><a href="#" style="color: #FCFBF8; text-decoration: none">İletişim</a></nav>
 <div style="grid-column: span 3"><div class="d" style="font-size: 32px; color: #FCFBF8; line-height: 1.15">Konaklamanızda bir şey eksik miydi?</div><div style="font-size: 14px; margin: 10px 0 18px">Buraya yazdıklarınızı yalnızca yönetim okur.</div><a href="#" class="lk" style="color: #FCFBF8">Geri bildirim bırak</a><div class="l" style="color: #C9B78F; margin-top: 44px">Acenteler · 2027 kataloğu</div><div style="display: flex; gap: 24px; margin-top: 14px"><a href="#" class="lk" style="color: #FCFBF8">TR</a><a href="#" class="lk" style="color: #FCFBF8">EN</a><a href="#" class="lk" style="color: #FCFBF8">DE</a><a href="#" class="lk" style="color: #FCFBF8">RU</a></div></div>
 </div>
-<div style="margin-top: 56px; font-size: 13px; line-height: 1.8; color: rgba(252,251,248,0.7)">T.C. Kültür ve Turizm Bakanlığı Turizm İşletme Belgesi No: G_24786 · 12 yaş üstü yetişkin oteli · Visa · Mastercard · Troy · 3D Secure ile güvenli ödeme</div>
+<div style="margin-top: 56px; font-size: 13px; line-height: 1.8; color: rgba(252,251,248,0.7)">T.C. Kültür ve Turizm Bakanlığı Turizm İşletme Belgesi No: G_24786 · 12 yaş üstü yetişkin oteli · Visa · Mastercard · Troy · 3D Secure ile güvenli ödeme · Arazi verisi: Mapzen, USGS, NOAA</div>
 <div class="l" style="display: flex; justify-content: space-between; margin-top: 24px; padding-top: 26px; border-top: 1px solid rgba(252,251,248,0.2); color: rgba(252,251,248,0.6); letter-spacing: 0.16em"><span>© 2026 Hillora Büyükada</span><span>KVKK · Çerezler · Mesafeli satış · İptal koşulları</span></div>
 </footer>
 </div>
 
 </template>
 <script src="../hillora/assets/hillora3d.js"></script>
-<script src="hillora-live.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="hillora-live.js?v=6"></script>
+<script src="app.js?v=6"></script>
+<script src="../hillora/assets/hillora-adresler.js?v=1" data-js="../hillora/assets/hillora-ege.js" data-assets="../hillora/assets/" data-root="./"></script>
 </body>
 </html>

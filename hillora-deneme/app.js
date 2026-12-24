@@ -88,7 +88,7 @@
   function sync(a, b) {
     if (a.nodeType !== 1) { if (a.data !== b.data) a.data = b.data; return; }
     a.__ev = b.__ev; bind(a);
-    if (a.localName === 'canvas') return;
+    if (a.localName === 'canvas' || a.hasAttribute('data-adresler')) return;
     var i, n, old = a.__attrs || [];
     for (i = 0; i < b.attributes.length; i++) {
       n = b.attributes[i].name;
